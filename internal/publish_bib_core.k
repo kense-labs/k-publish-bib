@@ -1,4 +1,4 @@
-namespace core;
+namespace publish_bib_core;
 
 import std;
 
