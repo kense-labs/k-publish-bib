@@ -1,10 +1,10 @@
 # 有限域契约验证
 
-- 实现提交 `6022a457b9fb12746f653313d4af6ccba775a22f`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `d99610a214553860e79fc2103dae235a0bcf6b93`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为BibTeX 学术文献条目解析器，校验 @article/@book/@inproceedings 条目头、花括号配对及 author=/title= 必填字段。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 6 个，为假的有 10 个。
 - 输入边界为合法文献条目、括号失配与缺失 author/title 共 16 组 BibTeX 验证。
-- 契约文件 SHA-256 为 `7404c478a3b2f946fce3fb73e972ae2b46af3528083221e458307e2adeb8e52e`。
+- 契约文件 SHA-256 为 `4a72ac9963500883de4d843e88dae7c03dc8b8632a8fb4f01e339682dfb42bbb`。
 
 ## 结果
 
@@ -21,7 +21,7 @@ TLC 穷举前 N−1 和全部 N 个观察值。每个编号由 K 测试程序的
 
 ## 反例
 
-在临时副本把 `    if core::find_bib(entry, 0, "title=") < 0 {` 改为 `    if false {` 后，第 3 号观察值出现反例。预期 0，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
+在临时副本把 `    if publish_bib_core::find_bib(entry, 0, "title=") < 0 {` 改为 `    if false {` 后，第 3 号观察值出现反例。预期 0，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
 
 ## 复核
 

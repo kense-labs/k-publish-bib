@@ -1,6 +1,6 @@
 # k-publish-bib
 
-K1952 · 文献条目解析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1952 · 文献条目解析 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 BibTeX 学术文献条目解析器，校验 @article/@book/@inproceedings 条目头、花括号配对及 author=/title= 必填字段。
 
@@ -11,7 +11,7 @@ BibTeX 学术文献条目解析器，校验 @article/@book/@inproceedings 条目
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import publish_bib;`：
 
 ```sh
-k add kense-labs/k-publish-bib --version "^0.1.0"
+k add kense-labs/k-publish-bib --version "^0.1.1"
 k lock
 k audit
 ```
