@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `d99610a214553860e79fc2103dae235a0bcf6b93`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `1758198fdb7568a0ed5eb01eba09c0183577666f`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为BibTeX 学术文献条目解析器，校验 @article/@book/@inproceedings 条目头、花括号配对及 author=/title= 必填字段。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 6 个，为假的有 10 个。
 - 输入边界为合法文献条目、括号失配与缺失 author/title 共 16 组 BibTeX 验证。
