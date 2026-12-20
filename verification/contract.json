@@ -1,0 +1,8 @@
+{
+  "scope": "BibTeX 学术文献条目解析器，校验 @article/@book/@inproceedings 条目头、花括号配对及 author=/title= 必填字段。",
+  "domain": "合法文献条目、括号失配与缺失 author/title 共 16 组 BibTeX 验证。",
+  "mutant": [
+    "    if core::find_bib(entry, 0, \"title=\") < 0 {",
+    "    if false {"
+  ]
+}
